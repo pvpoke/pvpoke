@@ -38148,7 +38148,7 @@
             "hp": 146
         },
         "types": ["water", "none"],
-        "fastMoves": ["COUNTER"],
+        "fastMoves": ["COUNTER", "SOAK"],
         "chargedMoves": ["MIRROR_COAT"],
         "defaultIVs": {
             "cp500": [14, 5, 14, 15],
@@ -38156,9 +38156,10 @@
             "cp2500": [50, 15, 15, 15],
             "cp1500l40": [40, 15, 15, 15]
         },
+        "searchPriority": 4,
         "buddyDistance": 3,
         "thirdMoveCost": 75000,
-        "released": false
+        "released": true
     },
     {
         "dex": 772,
