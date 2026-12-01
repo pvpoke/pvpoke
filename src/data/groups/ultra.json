@@ -27,6 +27,11 @@
         "chargedMoves": ["HYDRO_CANNON", "SKULL_BASH"]
     },
     {
+        "speciesId": "clefable",
+        "fastMove": "FAIRY_WIND",
+        "chargedMoves": ["MYSTICAL_FIRE", "MOONBLAST"]
+    },
+    {
         "speciesId": "cobalion",
         "fastMove": "DOUBLE_KICK",
         "chargedMoves": ["SACRED_SWORD", "STONE_EDGE"]
@@ -226,11 +231,6 @@
         "fastMove": "DRAGON_BREATH",
         "chargedMoves": ["BRUTAL_SWING", "FLY"],
         "shadowType": "shadow"
-    },
-    {
-        "speciesId": "clefable",
-        "fastMove": "FAIRY_WIND",
-        "chargedMoves": ["MYSTICAL_FIRE", "DRAINING_KISS"]
     },
     {
         "speciesId": "walrein",

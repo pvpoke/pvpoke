@@ -28,7 +28,7 @@
     {
         "speciesId": "clefable",
         "fastMove": "FAIRY_WIND",
-        "chargedMoves": ["MYSTICAL_FIRE", "METEOR_MASH"]
+        "chargedMoves": ["MYSTICAL_FIRE", "MOONBLAST"]
     },
     {
         "speciesId": "clodsire",
@@ -123,6 +123,11 @@
         "speciesId": "jumpluff",
         "fastMove": "FAIRY_WIND",
         "chargedMoves": ["ENERGY_BALL", "ACROBATICS"]
+    },
+    {
+        "speciesId": "lopunny",
+        "fastMove": "LOW_KICK",
+        "chargedMoves": ["TRIPLE_AXEL", "THUNDER_PUNCH"]
     },
     {
         "speciesId": "machamp_shadow",

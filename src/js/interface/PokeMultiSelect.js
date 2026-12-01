@@ -726,13 +726,17 @@ function PokeMultiSelect(element){
 					}
 
 					var moveId = "none";
-
-					if(n < 3){
-						moveId = pokemon.chargedMovePool[arr[n]-1].moveId;
-						pokemon.selectMove("charged", moveId, n-1);
+					
+					if(arr[n] > 0) {
+						if(n < 3){
+							moveId = pokemon.chargedMovePool[arr[n]-1].moveId;
+							pokemon.selectMove("charged", moveId, n-1);
+						} else{
+							moveId = pokemon.extraChargedMovePool[arr[n]-1].moveId;
+							pokemon.selectMove("extra-charged", moveId, 2);
+						}
 					} else{
-						moveId = pokemon.extraChargedMovePool[arr[n]-1].moveId;
-						pokemon.selectMove("extra-charged", moveId, 2);
+						pokemon.selectMove("charged", moveId, n-1);
 					}
 				}
 

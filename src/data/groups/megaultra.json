@@ -42,6 +42,11 @@
         "chargedMoves": ["THUNDER_PUNCH", "SUPER_POWER", "SEED_BOMB_PLUS"]
     },
     {
+        "speciesId": "clefable",
+        "fastMove": "FAIRY_WIND",
+        "chargedMoves": ["MYSTICAL_FIRE", "MOONBLAST"]
+    },
+    {
         "speciesId": "cobalion",
         "fastMove": "DOUBLE_KICK",
         "chargedMoves": ["SACRED_SWORD", "STONE_EDGE"]
@@ -260,11 +265,6 @@
         "speciesId": "typhlosion",
         "fastMove": "INCINERATE",
         "chargedMoves": ["BLAST_BURN", "THUNDER_PUNCH"]
-    },
-    {
-        "speciesId": "clefable",
-        "fastMove": "FAIRY_WIND",
-        "chargedMoves": ["MYSTICAL_FIRE", "DRAINING_KISS"]
     },
     {
         "speciesId": "clefable_mega",
