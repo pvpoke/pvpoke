@@ -401,6 +401,26 @@ class ActionLogic {
 		var bestCycleDamage = bestChargedDamage + (fastDamage * Math.ceil(poke.bestChargedMove.energy / poke.fastMove.energyGain));
 		var minimumCycleThreshold = 2;
 
+		// If it will take multiple best Charged Attacks to KO, prefer a self buffing move if available
+		if(poke.activeChargedMoves.length > 1 && ! poke.bestChargedMove.selfBuffing && opponent.hp / bestChargedDamage > 1 && opponent.hp / bestCycleDamage > 0.8){
+			let selfBuffMove = poke.activeChargedMoves.find(m => m != poke.bestChargedMove && m.selfBuffing && m.energy <= poke.energy);
+
+			battle.logDecision(poke, " is considering self buffing moves");
+
+			if(selfBuffMove && selfBuffMove.dpe / poke.bestChargedMove.dpe > 0.6 && selfBuffMove.energy - poke.bestChargedMove.energy <= 10) {
+				let moveIndex = poke.chargedMoves.indexOf(selfBuffMove);
+
+				action = new TimelineAction(
+					"charged",
+					poke.index,
+					turns,
+					moveIndex,
+					{shielded: false, buffs: false, priority: poke.priority});
+
+				return action;
+			}
+		}
+
 		// Prefer non-debuffing moves when it will take multiple to KO
 		if(poke.bestChargedMove.selfDebuffing && poke.bestChargedMove.energy > poke.fastestChargedMove.energy && poke.bestChargedMove.dpe / poke.fastestChargedMove.dpe < 2){
 			minimumCycleThreshold = 1.1;
