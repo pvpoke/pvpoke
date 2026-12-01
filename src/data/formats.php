@@ -59,6 +59,66 @@ $formats = array (
   ),
   4 => 
   array (
+    'title' => 'Battle Frontier (Spectral)',
+    'cup' => 'spectral',
+    'cp' => 1500,
+    'meta' => 'spectral',
+    'showCup' => true,
+    'showFormat' => true,
+    'showMeta' => true,
+  ),
+  5 => 
+  array (
+    'title' => 'Battle Frontier (Cauldron)',
+    'cup' => 'cauldron',
+    'cp' => 2500,
+    'meta' => 'cauldron',
+    'showCup' => true,
+    'showFormat' => true,
+    'showMeta' => true,
+  ),
+  6 => 
+  array (
+    'title' => 'Battle Frontier (Master)',
+    'cup' => 'battlefrontiermaster',
+    'cp' => 10000,
+    'meta' => 'battlefrontiermaster',
+    'showCup' => true,
+    'showFormat' => true,
+    'showMeta' => true,
+  ),
+  7 => 
+  array (
+    'title' => 'Devon Trail Cup',
+    'cup' => 'trail',
+    'cp' => 1500,
+    'meta' => 'trail',
+    'showCup' => true,
+    'showFormat' => true,
+    'showMeta' => true,
+  ),
+  8 => 
+  array (
+    'title' => 'Devon Fable Cup',
+    'cup' => 'fable',
+    'cp' => 1500,
+    'meta' => 'fable',
+    'showCup' => true,
+    'showFormat' => true,
+    'showMeta' => true,
+  ),
+  9 => 
+  array (
+    'title' => 'Gymbreakers Invitational Season 7',
+    'cup' => 'gymbreakers',
+    'cp' => 1500,
+    'meta' => 'gymbreakers',
+    'showCup' => true,
+    'showFormat' => true,
+    'showMeta' => true,
+  ),
+  10 => 
+  array (
     'title' => 'Master Premier Cup',
     'cup' => 'premier',
     'cp' => 10000,
@@ -73,7 +133,7 @@ $formats = array (
       1 => 'Legendary Pokémon, Mythical Pokémon, and Ultra Beasts are not eligible.',
     ),
   ),
-  5 => 
+  11 => 
   array (
     'title' => 'Little Cup',
     'cup' => 'little',
@@ -83,7 +143,7 @@ $formats = array (
     'showFormat' => false,
     'showMeta' => false,
   ),
-  6 => 
+  12 => 
   array (
     'title' => 'Catch Cup',
     'cup' => 'catch',
@@ -93,7 +153,7 @@ $formats = array (
     'showFormat' => false,
     'showMeta' => false,
   ),
-  7 => 
+  13 => 
   array (
     'title' => 'Custom',
     'cup' => 'custom',
