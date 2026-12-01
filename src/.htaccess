@@ -21,6 +21,7 @@ RewriteRule ^precious-paths/(.*)$ /$1 [R,L]
 RewriteRule ^memories/(.*)$ /$1 [R,L]
 RewriteRule ^forever-forward/(.*)$ /$1 [R,L]
 RewriteRule ^twilight-trails/(.*)$ /$1 [R,L]
+RewriteRule ^daydream-destinations/(.*)$ /$1 [R,L]
 
 Options -Indexes
 
