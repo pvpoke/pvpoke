@@ -89,16 +89,6 @@ $formats = array (
   ),
   7 => 
   array (
-    'title' => 'Devon Trail Cup',
-    'cup' => 'trail',
-    'cp' => 1500,
-    'meta' => 'trail',
-    'showCup' => true,
-    'showFormat' => true,
-    'showMeta' => true,
-  ),
-  8 => 
-  array (
     'title' => 'Devon Fable Cup',
     'cup' => 'fable',
     'cp' => 1500,
@@ -107,7 +97,7 @@ $formats = array (
     'showFormat' => true,
     'showMeta' => true,
   ),
-  9 => 
+  8 => 
   array (
     'title' => 'Gymbreakers Invitational Season 7',
     'cup' => 'gymbreakers',
@@ -117,7 +107,7 @@ $formats = array (
     'showFormat' => true,
     'showMeta' => true,
   ),
-  10 => 
+  9 => 
   array (
     'title' => 'Master Premier Cup',
     'cup' => 'premier',
@@ -133,7 +123,7 @@ $formats = array (
       1 => 'Legendary Pokémon, Mythical Pokémon, and Ultra Beasts are not eligible.',
     ),
   ),
-  11 => 
+  10 => 
   array (
     'title' => 'Little Cup',
     'cup' => 'little',
@@ -143,7 +133,7 @@ $formats = array (
     'showFormat' => false,
     'showMeta' => false,
   ),
-  12 => 
+  11 => 
   array (
     'title' => 'Catch Cup',
     'cup' => 'catch',
@@ -153,7 +143,7 @@ $formats = array (
     'showFormat' => false,
     'showMeta' => false,
   ),
-  13 => 
+  12 => 
   array (
     'title' => 'Custom',
     'cup' => 'custom',
