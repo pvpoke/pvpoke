@@ -104,6 +104,11 @@
         "ivs": [5, 15, 13]
     },
     {
+        "speciesId": "furret",
+        "fastMove": "SUCKER_PUNCH",
+        "chargedMoves": ["SWIFT", "BRICK_BREAK"]
+    },
+    {
         "speciesId": "guzzlord",
         "fastMove": "DRAGON_TAIL",
         "chargedMoves": ["BRUTAL_SWING", "SLUDGE_BOMB"]
@@ -139,11 +144,6 @@
         "speciesId": "malamar",
         "fastMove": "PSYWAVE",
         "chargedMoves": ["SUPER_POWER", "FOUL_PLAY"]
-    },
-    {
-        "speciesId": "mantine",
-        "fastMove": "WING_ATTACK",
-        "chargedMoves": ["TWISTER", "WATER_PULSE"]
     },
     {
         "speciesId": "marowak",
@@ -247,8 +247,13 @@
         "chargedMoves": ["BRICK_BREAK", "ROCK_SLIDE"]
     },
     {
-        "speciesId": "furret",
-        "fastMove": "SUCKER_PUNCH",
-        "chargedMoves": ["SWIFT", "BRICK_BREAK"]
+        "speciesId": "clefable",
+        "fastMove": "FAIRY_WIND",
+        "chargedMoves": ["MYSTICAL_FIRE", "METEOR_MASH"]
+    },
+    {
+        "speciesId": "toxapex",
+        "fastMove": "BITE",
+        "chargedMoves": ["BRINE", "SLUDGE_WAVE"]
     }
 ]

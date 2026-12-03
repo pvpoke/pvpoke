@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-02 00:20:53",
+    "timestamp": "2026-12-03 14:55:11",
     "id": "gamemaster",
     "title": "Default",
     "settings": {
@@ -6283,13 +6283,14 @@
             "types": ["water", "psychic"],
             "fastMoves": ["CONFUSION", "WATER_GUN"],
             "chargedMoves": ["ICE_BEAM", "PSYCHIC", "WATER_PULSE", "SURF", "SCALD", "DRAIN_PUNCH"],
+            "extraChargedMoves": ["CHILLING_WATER_PLUS"],
             "eliteMoves": ["SURF"],
             "defaultIVs": {
                 "cp500": [5, 13, 13, 15],
                 "cp1500": [14.5, 7, 14, 14],
                 "cp2500": [24.5, 4, 15, 13]
             },
-            "tags": ["mega", "shadoweligible"],
+            "tags": ["mega", "shadoweligible", "supermega"],
             "buddyDistance": 3,
             "thirdMoveCost": 50000,
             "released": true,

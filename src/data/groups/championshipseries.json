@@ -231,6 +231,11 @@
         "chargedMoves": ["GIGATON_HAMMER", "BULLDOZE"]
     },
     {
+        "speciesId": "toxapex",
+        "fastMove": "BITE",
+        "chargedMoves": ["BRINE", "SLUDGE_WAVE"]
+    },
+    {
         "speciesId": "umbreon",
         "fastMove": "SNARL",
         "chargedMoves": ["DARK_PULSE", "LAST_RESORT"]
@@ -247,8 +252,8 @@
         "chargedMoves": ["BRICK_BREAK", "ROCK_SLIDE"]
     },
     {
-        "speciesId": "toxapex",
-        "fastMove": "BITE",
-        "chargedMoves": ["BRINE", "SLUDGE_WAVE"]
+        "speciesId": "clefable",
+        "fastMove": "FAIRY_WIND",
+        "chargedMoves": ["MYSTICAL_FIRE", "METEOR_MASH"]
     }
 ]
