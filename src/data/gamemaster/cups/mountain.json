@@ -1,0 +1,16 @@
+{
+    "name": "mountain",
+    "title": "Mountain Cup",
+    "include": [
+        {
+            "filterType": "type",
+            "values": ["ground", "ice", "rock", "steel"]
+        }
+    ],
+    "exclude": [
+        {
+            "filterType": "tag",
+            "values": ["mega"]
+        }
+    ]
+}

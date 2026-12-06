@@ -49,6 +49,19 @@
 		]
 	},
 	{
+		"title": "Mountain Cup",
+		"cup": "mountain",
+		"cp": 1500,
+		"meta": "mountain",
+		"showCup": true,
+		"showFormat": true,
+		"showMeta": true,
+		"rules": [
+			"Pokemon must be at or below 1,500 CP to enter.",
+			"Only Rock-, Ground-, Ice-, and Steel-type Pokémon are eligible."
+		]
+	},
+	{
 		"title": "Battle Frontier (Spectral)",
 		"cup": "spectral",
 		"cp": 1500,
