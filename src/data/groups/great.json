@@ -66,11 +66,6 @@
         "chargedMoves": ["DRILL_RUN", "ROCK_SLIDE"]
     },
     {
-        "speciesId": "dunsparce",
-        "fastMove": "ASTONISH",
-        "chargedMoves": ["DRILL_RUN", "ROCK_SLIDE"]
-    },
-    {
         "speciesId": "electrode_hisuian",
         "fastMove": "THUNDER_SHOCK",
         "chargedMoves": ["WILD_CHARGE", "ENERGY_BALL"]
@@ -157,11 +152,6 @@
         "shadowType": "shadow"
     },
     {
-        "speciesId": "medicham",
-        "fastMove": "PSYCHO_CUT",
-        "chargedMoves": ["ICE_PUNCH", "DYNAMIC_PUNCH"]
-    },
-    {
         "speciesId": "melmetal",
         "fastMove": "THUNDER_SHOCK",
         "chargedMoves": ["DOUBLE_IRON_BASH", "DYNAMIC_PUNCH"]
@@ -175,12 +165,6 @@
         "speciesId": "morpeko_full_belly",
         "fastMove": "THUNDER_SHOCK",
         "chargedMoves": ["AURA_WHEEL_ELECTRIC", "PSYCHIC_FANGS"]
-    },
-    {
-        "speciesId": "ninetales_alolan_shadow",
-        "fastMove": "POWDER_SNOW",
-        "chargedMoves": ["WEATHER_BALL_ICE", "CHILLING_WATER"],
-        "shadowType": "shadow"
     },
     {
         "speciesId": "ninetales_shadow",
@@ -211,11 +195,6 @@
         "chargedMoves": ["MUD_BOMB", "DISCHARGE"]
     },
     {
-        "speciesId": "stunfisk_galarian",
-        "fastMove": "MUD_SHOT",
-        "chargedMoves": ["ROCK_SLIDE", "EARTHQUAKE"]
-    },
-    {
         "speciesId": "talonflame",
         "fastMove": "INCINERATE",
         "chargedMoves": ["FLY", "FLAME_CHARGE"]
@@ -231,9 +210,9 @@
         "chargedMoves": ["GIGATON_HAMMER", "BULLDOZE"]
     },
     {
-        "speciesId": "umbreon",
-        "fastMove": "SNARL",
-        "chargedMoves": ["DARK_PULSE", "LAST_RESORT"]
+        "speciesId": "toxapex",
+        "fastMove": "BITE",
+        "chargedMoves": ["BRINE", "SLUDGE_WAVE"]
     },
     {
         "speciesId": "ursaluna_shadow",
@@ -245,15 +224,5 @@
         "speciesId": "vigoroth",
         "fastMove": "SCRATCH",
         "chargedMoves": ["BRICK_BREAK", "ROCK_SLIDE"]
-    },
-    {
-        "speciesId": "clefable",
-        "fastMove": "FAIRY_WIND",
-        "chargedMoves": ["MYSTICAL_FIRE", "METEOR_MASH"]
-    },
-    {
-        "speciesId": "toxapex",
-        "fastMove": "BITE",
-        "chargedMoves": ["BRINE", "SLUDGE_WAVE"]
     }
 ]

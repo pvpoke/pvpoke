@@ -46,28 +46,13 @@
         "chargedMoves": ["AIR_CUTTER", "IRON_HEAD"]
     },
     {
-        "speciesId": "cradily",
-        "fastMove": "INFESTATION",
-        "chargedMoves": ["ROCK_SLIDE", "GRASS_KNOT"]
-    },
-    {
         "speciesId": "cramorant",
         "fastMove": "PECK",
         "chargedMoves": ["SURF", "FLY"]
     },
     {
-        "speciesId": "deoxys_defense",
-        "fastMove": "LOW_KICK",
-        "chargedMoves": ["PSYCHO_BOOST", "THUNDERBOLT"]
-    },
-    {
         "speciesId": "dunsparce",
         "fastMove": "ROLLOUT",
-        "chargedMoves": ["DRILL_RUN", "ROCK_SLIDE"]
-    },
-    {
-        "speciesId": "dunsparce",
-        "fastMove": "ASTONISH",
         "chargedMoves": ["DRILL_RUN", "ROCK_SLIDE"]
     },
     {
@@ -136,14 +121,10 @@
         "shadowType": "shadow"
     },
     {
-        "speciesId": "malamar",
+        "speciesId": "malamar_shadow",
         "fastMove": "PSYWAVE",
-        "chargedMoves": ["SUPER_POWER", "FOUL_PLAY"]
-    },
-    {
-        "speciesId": "mantine",
-        "fastMove": "WING_ATTACK",
-        "chargedMoves": ["TWISTER", "WATER_PULSE"]
+        "chargedMoves": ["FOUL_PLAY", "SUPER_POWER"],
+        "shadowType": "shadow"
     },
     {
         "speciesId": "marowak",
@@ -157,11 +138,6 @@
         "shadowType": "shadow"
     },
     {
-        "speciesId": "medicham",
-        "fastMove": "PSYCHO_CUT",
-        "chargedMoves": ["ICE_PUNCH", "DYNAMIC_PUNCH"]
-    },
-    {
         "speciesId": "melmetal",
         "fastMove": "THUNDER_SHOCK",
         "chargedMoves": ["DOUBLE_IRON_BASH", "DYNAMIC_PUNCH"]
@@ -170,17 +146,6 @@
         "speciesId": "mimikyu",
         "fastMove": "SHADOW_CLAW",
         "chargedMoves": ["SHADOW_SNEAK", "PLAY_ROUGH"]
-    },
-    {
-        "speciesId": "morpeko_full_belly",
-        "fastMove": "THUNDER_SHOCK",
-        "chargedMoves": ["AURA_WHEEL_ELECTRIC", "PSYCHIC_FANGS"]
-    },
-    {
-        "speciesId": "ninetales_alolan_shadow",
-        "fastMove": "POWDER_SNOW",
-        "chargedMoves": ["WEATHER_BALL_ICE", "CHILLING_WATER"],
-        "shadowType": "shadow"
     },
     {
         "speciesId": "ninetales_shadow",
@@ -211,16 +176,6 @@
         "chargedMoves": ["MUD_BOMB", "DISCHARGE"]
     },
     {
-        "speciesId": "stunfisk_galarian",
-        "fastMove": "MUD_SHOT",
-        "chargedMoves": ["ROCK_SLIDE", "EARTHQUAKE"]
-    },
-    {
-        "speciesId": "talonflame",
-        "fastMove": "INCINERATE",
-        "chargedMoves": ["FLY", "FLAME_CHARGE"]
-    },
-    {
         "speciesId": "thievul",
         "fastMove": "SUCKER_PUNCH",
         "chargedMoves": ["NIGHT_SLASH", "ICY_WIND"]
@@ -236,11 +191,6 @@
         "chargedMoves": ["BRINE", "SLUDGE_WAVE"]
     },
     {
-        "speciesId": "umbreon",
-        "fastMove": "SNARL",
-        "chargedMoves": ["DARK_PULSE", "LAST_RESORT"]
-    },
-    {
         "speciesId": "ursaluna_shadow",
         "fastMove": "SCRATCH",
         "chargedMoves": ["SWIFT", "FIRE_PUNCH"],
@@ -252,8 +202,9 @@
         "chargedMoves": ["BRICK_BREAK", "ROCK_SLIDE"]
     },
     {
-        "speciesId": "clefable",
+        "speciesId": "weezing_galarian_shadow",
         "fastMove": "FAIRY_WIND",
-        "chargedMoves": ["MYSTICAL_FIRE", "METEOR_MASH"]
+        "chargedMoves": ["SLUDGE", "BRUTAL_SWING"],
+        "shadowType": "shadow"
     }
 ]
