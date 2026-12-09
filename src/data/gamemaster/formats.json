@@ -62,6 +62,21 @@
 		]
 	},
 	{
+		"title": "EUIC 2027 Championship Series Cup",
+		"cup": "euic2027",
+		"cp": 1500,
+		"meta": "euic2027",
+		"showCup": true,
+		"showFormat": true,
+		"showMeta": true,
+		"rules": [
+			"Pokemon must be at or below 1,500 CP to enter.",
+			"Only Electric-, Rock-, Poison-, Ice-, and Dark-type Pokémon are eligible.",
+			"Grass-, Ground-, Fighting-, Steel-, and Fairy-type Pokémon are not eligible.",
+			"The following Pokémon are not allowed: Nidorina, Grimer, Lanturn, Magcargo, Sableye, Mega Sableye, Pachirisu, Drapion, Crustle, Pachirisu, Malamar, Mega Malamar, Dragalge, Charjabug, Minior, Carkol, Coalossal"
+		]
+	},
+	{
 		"title": "Battle Frontier (Spectral)",
 		"cup": "spectral",
 		"cp": 1500,

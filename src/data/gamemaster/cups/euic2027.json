@@ -1,0 +1,24 @@
+{
+    "name": "euic2027",
+    "title": "EUIC 2027 Championship Series Cup",
+    "link": "https://www.pokemon.com/us/news/registration-for-the-2027-europe-international-championships-opens-soon",
+    "include": [
+        {
+            "filterType": "type",
+            "name": "Type",
+            "values": ["dark", "electric", "ice", "poison", "rock"]
+        }
+    ],
+    "exclude": [
+        {
+            "filterType": "type",
+            "name": "Type",
+            "values": ["fairy", "fighting", "grass", "ground", "steel"]
+        },
+        {
+            "filterType": "id",
+            "name": "Species",
+            "values": ["nidorina", "grimer", "lanturn", "magcargo", "sableye", "sableye_mega", "pachirisu", "drapion", "crustle", "malamar", "malamar_mega", "dragalge", "minior_core", "charjabug", "carkol", "coalossal"]
+        }
+    ]
+}

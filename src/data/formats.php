@@ -74,6 +74,23 @@ $formats = array (
   ),
   5 => 
   array (
+    'title' => 'EUIC 2027 Championship Series Cup',
+    'cup' => 'euic2027',
+    'cp' => 1500,
+    'meta' => 'euic2027',
+    'showCup' => true,
+    'showFormat' => true,
+    'showMeta' => true,
+    'rules' => 
+    array (
+      0 => 'Pokemon must be at or below 1,500 CP to enter.',
+      1 => 'Only Electric-, Rock-, Poison-, Ice-, and Dark-type Pokémon are eligible.',
+      2 => 'Grass-, Ground-, Fighting-, Steel-, and Fairy-type Pokémon are not eligible.',
+      3 => 'The following Pokémon are not allowed: Nidorina, Grimer, Lanturn, Magcargo, Sableye, Mega Sableye, Pachirisu, Drapion, Crustle, Pachirisu, Malamar, Mega Malamar, Dragalge, Charjabug, Minior, Carkol, Coalossal',
+    ),
+  ),
+  6 => 
+  array (
     'title' => 'Battle Frontier (Spectral)',
     'cup' => 'spectral',
     'cp' => 1500,
@@ -82,7 +99,7 @@ $formats = array (
     'showFormat' => true,
     'showMeta' => true,
   ),
-  6 => 
+  7 => 
   array (
     'title' => 'Battle Frontier (Cauldron)',
     'cup' => 'cauldron',
@@ -92,7 +109,7 @@ $formats = array (
     'showFormat' => true,
     'showMeta' => true,
   ),
-  7 => 
+  8 => 
   array (
     'title' => 'Battle Frontier (Master)',
     'cup' => 'battlefrontiermaster',
@@ -102,7 +119,7 @@ $formats = array (
     'showFormat' => true,
     'showMeta' => true,
   ),
-  8 => 
+  9 => 
   array (
     'title' => 'Devon Fable Cup',
     'cup' => 'fable',
@@ -112,7 +129,7 @@ $formats = array (
     'showFormat' => true,
     'showMeta' => true,
   ),
-  9 => 
+  10 => 
   array (
     'title' => 'Gymbreakers Invitational Season 7',
     'cup' => 'gymbreakers',
@@ -122,7 +139,7 @@ $formats = array (
     'showFormat' => true,
     'showMeta' => true,
   ),
-  10 => 
+  11 => 
   array (
     'title' => 'Master Premier Cup',
     'cup' => 'premier',
@@ -138,7 +155,7 @@ $formats = array (
       1 => 'Legendary Pokémon, Mythical Pokémon, and Ultra Beasts are not eligible.',
     ),
   ),
-  11 => 
+  12 => 
   array (
     'title' => 'Little Cup',
     'cup' => 'little',
@@ -148,7 +165,7 @@ $formats = array (
     'showFormat' => false,
     'showMeta' => false,
   ),
-  12 => 
+  13 => 
   array (
     'title' => 'Catch Cup',
     'cup' => 'catch',
@@ -158,7 +175,7 @@ $formats = array (
     'showFormat' => false,
     'showMeta' => false,
   ),
-  13 => 
+  14 => 
   array (
     'title' => 'Custom',
     'cup' => 'custom',
