@@ -121,10 +121,10 @@ $formats = array (
   ),
   9 => 
   array (
-    'title' => 'Devon Fable Cup',
-    'cup' => 'fable',
+    'title' => 'Devon Paw Cup',
+    'cup' => 'paw',
     'cp' => 1500,
-    'meta' => 'fable',
+    'meta' => 'paw',
     'showCup' => true,
     'showFormat' => true,
     'showMeta' => true,
