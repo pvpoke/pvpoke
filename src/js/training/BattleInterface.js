@@ -516,9 +516,9 @@ var BattlerMaster = (function () {
 							damageAnimationOccurred = true;
 							var effectiveness = "effective";
 
-							if(animation.value > 1){
+							if(animation.value > 1.001){
 								effectiveness = "super-effective";
-							} else if(animation.value < 1){
+							} else if(animation.value < .999){
 								effectiveness = "not-very-effective";
 							}
 
