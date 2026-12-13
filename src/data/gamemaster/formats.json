@@ -62,6 +62,19 @@
 		]
 	},
 	{
+		"title": "Holiday Cup",
+		"cup": "holiday",
+		"cp": 1500,
+		"meta": "holiday",
+		"showCup": true,
+		"showFormat": true,
+		"showMeta": true,
+		"rules": [
+			"Pokemon must be at or below 1,500 CP to enter.",
+			"Only Normal-, Grass-, Electric-, Flying-, Ice-, and Ghost-type Pokémon are eligible."
+		]
+	},
+	{
 		"title": "EUIC 2027 Championship Series Cup",
 		"cup": "euic2027",
 		"cp": 1500,
