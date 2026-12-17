@@ -1554,6 +1554,11 @@ var GameMaster = (function () {
 							if(pokemon.speciesName.toLowerCase().startsWith(param)){
 								valid = true;
 							}
+							
+							// Name search
+							if(pokemon.speciesId.toLowerCase().startsWith(param)){
+								valid = true;
+							}
 
 							// Type search
 							if(pokemon.types.indexOf(param) > -1){

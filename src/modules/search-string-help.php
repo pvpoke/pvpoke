@@ -10,6 +10,10 @@
 			<td>gfisk (<a class="nickname-list" href="#">List of nicknames<a>)</td>
 		</tr>
 		<tr>
+			<td><strong>Pokemon ID</strong></td>
+			<td>sableye_mega</td>
+		</tr>
+		<tr>
 			<td><strong>Pokemon Type</strong></td>
 			<td>water</td>
 		</tr>
