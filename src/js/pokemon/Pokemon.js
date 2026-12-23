@@ -216,6 +216,11 @@ function Pokemon(id, i, b, d){
 				move.displayName = move.name + "*";
 			}
 
+			// For Silvally, set Multi-Attack's type to the Pokemon's type
+			if(move.moveId == "MULTI_ATTACK"){
+				move.type = this.types[0];
+			}
+
 			this.chargedMovePool.push(move);
 		}
 	}

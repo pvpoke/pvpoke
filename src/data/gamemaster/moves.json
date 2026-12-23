@@ -155,6 +155,21 @@
         "turns": 1
     },
     {
+        "moveId": "ARMOR_CANNON",
+        "name": "Armor Cannon",
+        "abbreviation": "ArC",
+        "type": "fire",
+        "power": 90,
+        "energy": 40,
+        "energyGain": 0,
+        "cooldown": 500,
+        "buffs": [0, -2],
+        "buffTarget": "self",
+        "buffApplyChance": "1",
+        "archetype": "Debuff",
+        "turns": 1
+    },
+    {
         "moveId": "ASTONISH",
         "name": "Astonish",
         "type": "ghost",
@@ -277,6 +292,21 @@
         "energyGain": 4,
         "cooldown": 500,
         "archetype": "Fast Charge",
+        "turns": 1
+    },
+    {
+        "moveId": "BITTER_BLADE",
+        "name": "Bitter Blade",
+        "abbreviation": "BtB",
+        "type": "fire",
+        "power": 60,
+        "energy": 40,
+        "energyGain": 0,
+        "cooldown": 500,
+        "buffs": [0, 1],
+        "buffTarget": "self",
+        "buffApplyChance": "1",
+        "archetype": "Boost",
         "turns": 1
     },
     {
@@ -818,6 +848,19 @@
         "cooldown": 500,
         "archetype": "General",
         "turns": 1
+    },
+    {
+        "moveId": "DISCHARGE_PLUS",
+        "name": "Discharge+",
+        "abbreviation": "D+",
+        "type": "electric",
+        "power": 50,
+        "energy": 35,
+        "energyGain": 0,
+        "cooldown": 500,
+        "archetype": "Spam/Bait",
+        "turns": 1,
+        "isMegaMove": true
     },
     {
         "moveId": "DIVE",
@@ -2005,6 +2048,19 @@
         "turns": 1
     },
     {
+        "moveId": "ICE_BEAM_PLUS",
+        "name": "Ice Beam+",
+        "abbreviation": "IB+",
+        "type": "ice",
+        "power": 80,
+        "energy": 50,
+        "energyGain": 0,
+        "cooldown": 500,
+        "archetype": "General",
+        "turns": 1,
+        "isMegaMove": true
+    },
+    {
         "moveId": "ICE_BURN",
         "name": "Ice Burn",
         "abbreviation": "IBu",
@@ -2567,6 +2623,18 @@
         "cooldown": 1500,
         "archetype": "Heavy Damage",
         "turns": 3
+    },
+    {
+        "moveId": "MULTI_ATTACK",
+        "name": "Multi-Attack",
+        "abbreviation": "MtA",
+        "type": "normal",
+        "power": 75,
+        "energy": 40,
+        "energyGain": 0,
+        "cooldown": 500,
+        "archetype": "Spam/Bait",
+        "turns": 1
     },
     {
         "moveId": "MYSTICAL_FIRE",
