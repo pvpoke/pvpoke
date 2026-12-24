@@ -10,6 +10,10 @@
 		"values": ["mega"]
 	}, {
 		"filterType": "id",
+		"values": ["morpeko_full_belly", "minior_core", "cramorant", "mimikyu"],
+		"leagues": [1500]
+	}, {
+		"filterType": "id",
 		"values": ["smeargle", "articuno", "celebi", "ho_oh", "hoopa", "lugia", "moltres", "rayquaza", "regice", "regieleki", "regigigas", "shaymin", "shaymin_sky", "zapdos", "morpeko_full_belly"],
 		"leagues": [500]
 	}],

@@ -59,21 +59,6 @@ $formats = array (
   ),
   4 => 
   array (
-    'title' => 'Mountain Cup',
-    'cup' => 'mountain',
-    'cp' => 1500,
-    'meta' => 'mountain',
-    'showCup' => true,
-    'showFormat' => true,
-    'showMeta' => true,
-    'rules' => 
-    array (
-      0 => 'Pokemon must be at or below 1,500 CP to enter.',
-      1 => 'Only Rock-, Ground-, Ice-, and Steel-type Pokémon are eligible.',
-    ),
-  ),
-  5 => 
-  array (
     'title' => 'Holiday Cup',
     'cup' => 'holiday',
     'cp' => 1500,
@@ -87,7 +72,7 @@ $formats = array (
       1 => 'Only Normal-, Grass-, Electric-, Flying-, Ice-, and Ghost-type Pokémon are eligible.',
     ),
   ),
-  6 => 
+  5 => 
   array (
     'title' => 'EUIC 2027 Championship Series Cup',
     'cup' => 'euic2027',
@@ -104,7 +89,7 @@ $formats = array (
       3 => 'The following Pokémon are not allowed: Nidorina, Grimer, Lanturn, Magcargo, Sableye, Mega Sableye, Pachirisu, Drapion, Crustle, Pachirisu, Malamar, Mega Malamar, Dragalge, Charjabug, Minior, Carkol, Coalossal',
     ),
   ),
-  7 => 
+  6 => 
   array (
     'title' => 'Battle Frontier (Spectral)',
     'cup' => 'spectral',
@@ -114,7 +99,7 @@ $formats = array (
     'showFormat' => true,
     'showMeta' => true,
   ),
-  8 => 
+  7 => 
   array (
     'title' => 'Battle Frontier (Cauldron)',
     'cup' => 'cauldron',
@@ -124,7 +109,7 @@ $formats = array (
     'showFormat' => true,
     'showMeta' => true,
   ),
-  9 => 
+  8 => 
   array (
     'title' => 'Battle Frontier (Master)',
     'cup' => 'battlefrontiermaster',
@@ -134,7 +119,7 @@ $formats = array (
     'showFormat' => true,
     'showMeta' => true,
   ),
-  10 => 
+  9 => 
   array (
     'title' => 'Devon Paw Cup',
     'cup' => 'paw',
@@ -144,7 +129,7 @@ $formats = array (
     'showFormat' => true,
     'showMeta' => true,
   ),
-  11 => 
+  10 => 
   array (
     'title' => 'Gymbreakers Invitational Season 7',
     'cup' => 'gymbreakers',
@@ -154,7 +139,7 @@ $formats = array (
     'showFormat' => true,
     'showMeta' => true,
   ),
-  12 => 
+  11 => 
   array (
     'title' => 'Master Premier Cup',
     'cup' => 'premier',
@@ -170,7 +155,7 @@ $formats = array (
       1 => 'Legendary Pokémon, Mythical Pokémon, and Ultra Beasts are not eligible.',
     ),
   ),
-  13 => 
+  12 => 
   array (
     'title' => 'Little Cup',
     'cup' => 'little',
@@ -180,7 +165,7 @@ $formats = array (
     'showFormat' => false,
     'showMeta' => false,
   ),
-  14 => 
+  13 => 
   array (
     'title' => 'Catch Cup',
     'cup' => 'catch',
@@ -190,7 +175,7 @@ $formats = array (
     'showFormat' => false,
     'showMeta' => false,
   ),
-  15 => 
+  14 => 
   array (
     'title' => 'Custom',
     'cup' => 'custom',
