@@ -7,10 +7,9 @@
 	}],
 	"exclude": [{
 		"filterType": "type",
-		"values":  ["psychic"]
+		"values":  ["ghost", "flying", "psychic"]
 	}, {
 		"filterType": "tag",
 		"values":  ["mega"]
-	}],
-	"link": "https://bit.ly/3OHDut7"
+	}]
 }

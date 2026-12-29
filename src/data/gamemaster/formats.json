@@ -49,16 +49,17 @@
 		]
 	},
 	{
-		"title": "Holiday Cup",
-		"cup": "holiday",
+		"title": "Fighting Cup",
+		"cup": "fighting",
 		"cp": 1500,
-		"meta": "holiday",
+		"meta": "fighting",
 		"showCup": true,
 		"showFormat": true,
 		"showMeta": true,
 		"rules": [
 			"Pokemon must be at or below 1,500 CP to enter.",
-			"Only Normal-, Grass-, Electric-, Flying-, Ice-, and Ghost-type Pokémon are eligible."
+			"Only Fighting-type Pokémon are eligible.",
+			"Flying-, Psychic-, and Ghost-type Pokémon are not eligible."
 		]
 	},
 	{

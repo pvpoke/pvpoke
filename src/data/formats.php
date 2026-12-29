@@ -59,17 +59,18 @@ $formats = array (
   ),
   4 => 
   array (
-    'title' => 'Holiday Cup',
-    'cup' => 'holiday',
+    'title' => 'Fighting Cup',
+    'cup' => 'fighting',
     'cp' => 1500,
-    'meta' => 'holiday',
+    'meta' => 'fighting',
     'showCup' => true,
     'showFormat' => true,
     'showMeta' => true,
     'rules' => 
     array (
       0 => 'Pokemon must be at or below 1,500 CP to enter.',
-      1 => 'Only Normal-, Grass-, Electric-, Flying-, Ice-, and Ghost-type Pokémon are eligible.',
+      1 => 'Only Fighting-type Pokémon are eligible.',
+      2 => 'Flying-, Psychic-, and Ghost-type Pokémon are not eligible.',
     ),
   ),
   5 => 
