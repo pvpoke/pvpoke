@@ -1,5 +1,5 @@
 <?php require_once 'modules/config.php';
-$SITE_VERSION = '1.40.8.12';
+$SITE_VERSION = '1.40.8.13';
 
 // This prevents caching on local testing
 if (strpos($WEB_ROOT, 'src') !== false) {

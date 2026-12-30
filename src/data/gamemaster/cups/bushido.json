@@ -1,0 +1,21 @@
+{
+  "name": "bushido",
+  "title": "武士道カップ (Bushido Cup)",
+  "include": [{
+      "filterType": "dex",
+      "values": [1,493,899,905,1011,1013]
+    },{
+      "filterType": "id",
+      "values": ["samurott_hisuian","lilligant_hisuian","zoruark_hisuian","braviary_hisuian","zorua_hisuian","avalugg_hisuian","decidueye_hisuian"]
+  }],
+  "exclude": [{
+      "filterType": "tag",
+      "values": ["alolan","galarian","paldean","mega","shadow"]
+  },{
+    "filterType": "type",
+    "values": []
+  },{
+    "filterType": "id",
+    "values": ["altaria","azumarill","bastiodon","chansey","clefable","dusclops","forretress","giratina_altered","giratina_origin","heatran","ho_oh","kingdra","lanturn","latias","latios","lugia","medicham","pachirisu","raikou","rayquaza","sableye","spiritomb","teddiursa","wartortle","wigglytuff","wobbuffet","wormadam_trash"]
+  }]
+}

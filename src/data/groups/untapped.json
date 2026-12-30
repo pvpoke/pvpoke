@@ -1,0 +1,229 @@
+[
+  {
+    "speciesId": "articuno",
+    "fastMove": "POWDER_SNOW",
+    "chargedMoves": ["ICY_WIND","HURRICANE"]
+  },
+  {
+    "speciesId": "charizard_mega_x",
+    "fastMove": "DRAGON_BREATH",
+    "chargedMoves": ["BLAST_BURN","AIR_CUTTER"]
+  },
+  {
+    "speciesId": "enamorus_incarnate",
+    "fastMove": "FAIRY_WIND",
+    "chargedMoves": ["FLY","DAZZLING_GLEAM"]
+  },
+  {
+    "speciesId": "enamorus_therian",
+    "fastMove": "FAIRY_WIND",
+    "chargedMoves": ["FLY","MOONBLAST"]
+  },
+  {
+    "speciesId": "genesect_burn",
+    "fastMove": "FURY_CUTTER",
+    "chargedMoves": ["MAGNET_BOMB","TECHNO_BLAST_BURN"]
+  },
+  {
+    "speciesId": "genesect_chill",
+    "fastMove": "FURY_CUTTER",
+    "chargedMoves": ["MAGNET_BOMB","TECHNO_BLAST_CHILL"]
+  },
+  {
+    "speciesId": "genesect_douse",
+    "fastMove": "FURY_CUTTER",
+    "chargedMoves": ["MAGNET_BOMB","TECHNO_BLAST_DOUSE"]
+  },
+  {
+    "speciesId": "gholdengo",
+    "fastMove": "ASTONISH",
+    "chargedMoves": ["SHADOW_BALL","DAZZLING_GLEAM"]
+  },
+  {
+    "speciesId": "giratina_altered",
+    "fastMove": "DRAGON_BREATH",
+    "chargedMoves": ["DRAGON_CLAW","SHADOW_FORCE"]
+  },
+  {
+    "speciesId": "giratina_origin",
+    "fastMove": "DRAGON_TAIL",
+    "chargedMoves": ["SHADOW_BALL","OMINOUS_WIND"]
+  },
+  {
+    "speciesId": "goodra",
+    "fastMove": "DRAGON_BREATH",
+    "chargedMoves": ["AQUA_TAIL","DRACO_METEOR"]
+  },
+  {
+    "speciesId": "heatran",
+    "fastMove": "FIRE_SPIN",
+    "chargedMoves": ["MAGMA_STORM","IRON_HEAD"]
+  },
+  {
+    "speciesId": "houndoom_mega",
+    "fastMove": "INCINERATE",
+    "chargedMoves": ["TRAILBLAZE","FLAMETHROWER","DARK_PULSE_PLUS"]
+  },
+  {
+    "speciesId": "hydreigon",
+    "fastMove": "DRAGON_BREATH",
+    "chargedMoves": ["BRUTAL_SWING","FLY"]
+  },
+  {
+    "speciesId": "hydreigon_shadow",
+    "fastMove": "DRAGON_BREATH",
+    "chargedMoves": ["BRUTAL_SWING","FLY"],
+    "shadowType": "shadow"
+  },
+  {
+    "speciesId": "kingambit",
+    "fastMove": "LOW_KICK",
+    "chargedMoves": ["KOWTOW_CLEAVE","IRON_HEAD"]
+  },
+  {
+    "speciesId": "kyurem",
+    "fastMove": "DRAGON_BREATH",
+    "chargedMoves": ["GLACIATE","DRAGON_CLAW"]
+  },
+  {
+    "speciesId": "landorus_incarnate",
+    "fastMove": "MUD_SHOT",
+    "chargedMoves": ["EARTH_POWER","ROCK_SLIDE"]
+  },
+  {
+    "speciesId": "landorus_incarnate_shadow",
+    "fastMove": "MUD_SHOT",
+    "chargedMoves": ["EARTH_POWER","ROCK_SLIDE"]
+  },
+  {
+    "speciesId": "latias",
+    "fastMove": "DRAGON_BREATH",
+    "chargedMoves": ["AURA_SPHERE","MIST_BALL"]
+  },
+  {
+    "speciesId": "latias_shadow",
+    "fastMove": "DRAGON_BREATH",
+    "chargedMoves": ["AURA_SPHERE","MIST_BALL"],
+    "shadowType": "shadow"
+  },
+  {
+    "speciesId": "latios",
+    "fastMove": "DRAGON_BREATH",
+    "chargedMoves": ["AURA_SPHERE","LUSTER_PURGE"]
+  },
+  {
+    "speciesId": "latios_shadow",
+    "fastMove": "DRAGON_BREATH",
+    "chargedMoves": ["AURA_SPHERE","LUSTER_PURGE"],
+    "shadowType": "shadow"
+  },
+  {
+    "speciesId": "primarina",
+    "fastMove": "WATERFALL",
+    "chargedMoves": ["DISARMING_VOICE","HYDRO_CANNON"]
+  },
+  {
+    "speciesId": "raikou",
+    "fastMove": "THUNDER_SHOCK",
+    "chargedMoves": ["AURA_SPHERE","WILD_CHARGE"]
+  },
+  {
+    "speciesId": "raikou_shadow",
+    "fastMove": "THUNDER_SHOCK",
+    "chargedMoves": ["WILD_CHARGE","AURA_SPHERE"],
+    "shadowType": "shadow"
+  },
+  {
+    "speciesId": "rayquaza",
+    "fastMove": "DRAGON_TAIL",
+    "chargedMoves": ["BREAKING_SWIPE","DRAGON_ASCENT"]
+  },
+  {
+    "speciesId": "rillaboom",
+    "fastMove": "SCRATCH",
+    "chargedMoves": ["DRUM_BEATING","EARTH_POWER"]
+  },
+  {
+    "speciesId": "salamence",
+    "fastMove": "DRAGON_TAIL",
+    "chargedMoves": ["FLY","BRUTAL_SWING"]
+  },
+  {
+    "speciesId": "salamence_shadow",
+    "fastMove": "DRAGON_TAIL",
+    "chargedMoves": ["FLY","BRUTAL_SWING"],
+    "shadowType": "shadow"
+  },
+  {
+    "speciesId": "skarmory_mega",
+    "fastMove": "AIR_SLASH",
+    "chargedMoves": ["BRAVE_BIRD","DRILL_RUN","DRILL_PECK_PLUS"]
+  },
+  {
+    "speciesId": "slowbro_mega",
+    "fastMove": "CONFUSION",
+    "chargedMoves": ["ICE_BEAM","DRAIN_PUNCH","CHILLING_WATER_PLUS"]
+  },
+  {
+    "speciesId": "staraptor_mega",
+    "fastMove": "GUST",
+    "chargedMoves": ["CLOSE_COMBAT","BLAZE_KICK","BRAVE_BIRD_PLUS"]
+  },
+  {
+    "speciesId": "starmie_mega",
+    "fastMove": "PSYWAVE",
+    "chargedMoves": ["TRIPLE_AXEL","POWER_GEM","LIQUIDATION_PLUS"]
+  },
+  {
+    "speciesId": "sylveon",
+    "fastMove": "FAIRY_WIND",
+    "chargedMoves": ["MOONBLAST","SHADOW_BALL"]
+  },
+  {
+    "speciesId": "tapu_lele",
+    "fastMove": "ASTONISH",
+    "chargedMoves": ["PSYSHOCK","NATURES_MADNESS"]
+  },
+  {
+    "speciesId": "togekiss",
+    "fastMove": "PECK",
+    "chargedMoves": ["DAZZLING_GLEAM","AURA_SPHERE"]
+  },
+  {
+    "speciesId": "tyranitar",
+    "fastMove": "DRAGON_BREATH",
+    "chargedMoves": ["BRUTAL_SWING","STONE_EDGE"]
+  },
+  {
+    "speciesId": "tyranitar_shadow",
+    "fastMove": "DRAGON_BREATH",
+    "chargedMoves": ["BRUTAL_SWING","STONE_EDGE"],
+    "shadowType": "shadow"
+  },
+  {
+    "speciesId": "venusaur_mega",
+    "fastMove": "VINE_WHIP",
+    "chargedMoves": ["FRENZY_PLANT","SLUDGE"]
+  },
+  {
+    "speciesId": "zacian_hero",
+    "fastMove": "QUICK_ATTACK",
+    "chargedMoves": ["WILD_CHARGE","PLAY_ROUGH"]
+  },
+  {
+    "speciesId": "zamazenta_hero",
+    "fastMove": "ICE_FANG",
+    "chargedMoves": ["CLOSE_COMBAT","CRUNCH"]
+  },
+  {
+    "speciesId": "zapdos",
+    "fastMove": "THUNDER_SHOCK",
+    "chargedMoves": ["DRILL_PECK","HEAT_WAVE"]
+  },
+  {
+    "speciesId": "zapdos_shadow",
+    "fastMove": "THUNDER_SHOCK",
+    "chargedMoves": ["DRILL_PECK","HEAT_WAVE"],
+    "shadowType": "shadow"
+  }
+]

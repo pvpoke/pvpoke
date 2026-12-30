@@ -1,0 +1,23 @@
+{
+    "name": "capped",
+    "title": "Battle Frontier (Capped)",
+    "rankingAlias": "mega",
+    "include": [],
+    "exclude": [],
+    "restrictedPicks": 3,
+    "restrictedPokemon": ["clefable","clefable_mega","cramorant","florges","forretress","mimikyu","tinkaton","zygarde_complete","annihilape","blastoise","corviknight","cresselia","deoxys_defense","dondozo","dusknoir","empoleon","feraligatr","giratina_altered","guzzlord","hydreigon","jellicent","kyurem","lapras","malamar","malamar_mega","mandibuzz","melmetal","moltres_galarian","muk_alolan","regidrago","rillaboom","seismitoad","skeledirge","slowbro_mega","snorlax","starmie","starmie_mega","toucannon","turtonator","umbreon","virizion","ampharos","audino_mega","bellibolt","cradily","drapion","electabuzz","electride_hisuian","greninja","kingdra","kommo_o","lickilicky","mawile_mega","miltank","raichu_mega_x","raikou","registeel","steelix","swampert","talonflame","tentacruel","togekiss","typhlosion","ursaluna","walrein","weezing_galarian","zapdos","zeraora"],
+    "tierRules": {
+        "max": 11,
+        "floor": 0,
+        "tiers": [{
+            "points": 6,
+            "pokemon": ["clefable","clefable_mega","cramorant","florges","forretress","mimikyu","tinkaton","zygarde_complete"]
+        }, {
+            "points": 4,
+            "pokemon": ["annihilape","blastoise","corviknight","cresselia","deoxys_defense","dondozo","dusknoir","empoleon","feraligatr","giratina_altered","guzzlord","hydreigon","jellicent","kyurem","lapras","malamar","malamar_mega","mandibuzz","melmetal","moltres_galarian","muk_alolan","regidrago","rillaboom","seismitoad","skeledirge","slowbro_mega","snorlax","starmie","starmie_mega","toucannon","turtonator","umbreon","virizion"]
+        }, {
+            "points": 1,
+            "pokemon": ["ampharos","audino_mega","bellibolt","cradily","drapion","electabuzz","electride_hisuian","greninja","kingdra","kommo_o","lickilicky","mawile_mega","miltank","raichu_mega_x","raikou","registeel","steelix","swampert","talonflame","tentacruel","togekiss","typhlosion","ursaluna","walrein","weezing_galarian","zapdos","zeraora"]
+        }]
+    }
+}

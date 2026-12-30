@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-29 16:04:49",
+    "timestamp": "2026-12-31 00:39:03",
     "id": "gamemaster",
     "title": "Default",
     "settings": {
@@ -57,6 +57,61 @@
                     "values": ["rayquaza_mega", "groudon_primal", "kyogre_primal", "metagross_mega", "heracross_mega", "delphox_mega", "dragonite_mega", "tyranitar_mega", "salamence_mega", "garchomp_mega", "mewtwo_mega_y", "mewtwo_mega_x", "gyarados_mega", "greninja_mega", "chesnaught_mega", "charizard_mega_y", "swampert_mega", "latios_mega", "latias_mega", "gallade_mega", "gengar_mega", "aggron_mega", "kyogre", "xerneas", "yveltal", "palkia_origin", "ursaluna", "marshadow", "lugia", "kyurem_white", "groudon", "reshiram", "lunala", "zacian_crowned_sword", "eternatus", "palkia", "necrozma_dawn_wings", "metagross", "zamazenta_crowned_shield", "zygarde_complete", "dialga_origin", "landorus_therian", "keldeo_resolute", "keldeo_ordinary"]
                 }
             ]
+        },
+        {
+            "name": "bushido",
+            "title": "武士道カップ (Bushido Cup)",
+            "include": [
+                {
+                    "filterType": "dex",
+                    "values": [1, 493, 899, 905, 1011, 1013]
+                },
+                {
+                    "filterType": "id",
+                    "values": ["samurott_hisuian", "lilligant_hisuian", "zoruark_hisuian", "braviary_hisuian", "zorua_hisuian", "avalugg_hisuian", "decidueye_hisuian"]
+                }
+            ],
+            "exclude": [
+                {
+                    "filterType": "tag",
+                    "values": ["alolan", "galarian", "paldean", "mega", "shadow"]
+                },
+                {
+                    "filterType": "type",
+                    "values": []
+                },
+                {
+                    "filterType": "id",
+                    "values": ["altaria", "azumarill", "bastiodon", "chansey", "clefable", "dusclops", "forretress", "giratina_altered", "giratina_origin", "heatran", "ho_oh", "kingdra", "lanturn", "latias", "latios", "lugia", "medicham", "pachirisu", "raikou", "rayquaza", "sableye", "spiritomb", "teddiursa", "wartortle", "wigglytuff", "wobbuffet", "wormadam_trash"]
+                }
+            ]
+        },
+        {
+            "name": "capped",
+            "title": "Battle Frontier (Capped)",
+            "rankingAlias": "mega",
+            "include": [],
+            "exclude": [],
+            "restrictedPicks": 3,
+            "restrictedPokemon": ["clefable", "clefable_mega", "cramorant", "florges", "forretress", "mimikyu", "tinkaton", "zygarde_complete", "annihilape", "blastoise", "corviknight", "cresselia", "deoxys_defense", "dondozo", "dusknoir", "empoleon", "feraligatr", "giratina_altered", "guzzlord", "hydreigon", "jellicent", "kyurem", "lapras", "malamar", "malamar_mega", "mandibuzz", "melmetal", "moltres_galarian", "muk_alolan", "regidrago", "rillaboom", "seismitoad", "skeledirge", "slowbro_mega", "snorlax", "starmie", "starmie_mega", "toucannon", "turtonator", "umbreon", "virizion", "ampharos", "audino_mega", "bellibolt", "cradily", "drapion", "electabuzz", "electride_hisuian", "greninja", "kingdra", "kommo_o", "lickilicky", "mawile_mega", "miltank", "raichu_mega_x", "raikou", "registeel", "steelix", "swampert", "talonflame", "tentacruel", "togekiss", "typhlosion", "ursaluna", "walrein", "weezing_galarian", "zapdos", "zeraora"],
+            "tierRules": {
+                "max": 11,
+                "floor": 0,
+                "tiers": [
+                    {
+                        "points": 6,
+                        "pokemon": ["clefable", "clefable_mega", "cramorant", "florges", "forretress", "mimikyu", "tinkaton", "zygarde_complete"]
+                    },
+                    {
+                        "points": 4,
+                        "pokemon": ["annihilape", "blastoise", "corviknight", "cresselia", "deoxys_defense", "dondozo", "dusknoir", "empoleon", "feraligatr", "giratina_altered", "guzzlord", "hydreigon", "jellicent", "kyurem", "lapras", "malamar", "malamar_mega", "mandibuzz", "melmetal", "moltres_galarian", "muk_alolan", "regidrago", "rillaboom", "seismitoad", "skeledirge", "slowbro_mega", "snorlax", "starmie", "starmie_mega", "toucannon", "turtonator", "umbreon", "virizion"]
+                    },
+                    {
+                        "points": 1,
+                        "pokemon": ["ampharos", "audino_mega", "bellibolt", "cradily", "drapion", "electabuzz", "electride_hisuian", "greninja", "kingdra", "kommo_o", "lickilicky", "mawile_mega", "miltank", "raichu_mega_x", "raikou", "registeel", "steelix", "swampert", "talonflame", "tentacruel", "togekiss", "typhlosion", "ursaluna", "walrein", "weezing_galarian", "zapdos", "zeraora"]
+                    }
+                ]
+            }
         },
         {
             "name": "catch",
@@ -657,6 +712,17 @@
             ]
         },
         {
+            "name": "untapped",
+            "title": "Battle Frontier (Untapped)",
+            "include": [],
+            "exclude": [
+                {
+                    "filterType": "id",
+                    "values": ["aerodactyl_mega", "aggron_mega", "ampharos_mega", "blastoise_mega", "blaziken_mega", "chandelure_mega", "charizard_mega_y", "chesnaught_mega", "clefable_mega", "delphox_mega", "dialga", "dialga_origin", "dragonite", "dragonite_mega", "eternatus", "florges", "gallade_mega", "garchomp", "garchomp_mega", "gardevoir_mega", "gengar_mega", "goodra_hisuian", "greninja_mega", "groudon", "groudon_primal", "gyarados", "gyarados_mega", "heracross_mega", "ho_oh", "keldeo_ordinary", "keldeo_resolute", "kyogre", "kyogre_primal", "kyurem_black", "kyurem_white", "landorus_therian", "latias_mega", "latios_mega", "lucario_mega", "lugia", "lunala", "marshadow", "melmetal", "meloetta_aria", "metagross", "metagross_mega", "mewtwo_mega_x", "mewtwo_mega_y", "necrozma_dawn_wings", "necrozma_dusk_mane", "nihilego", "palkia", "palkia_origin", "rayquaza_mega", "reshiram", "rhyperior", "salamence_mega", "scizor_mega", "solgaleo", "steelix_mega", "swampert_mega", "tyranitar_mega", "ursaluna", "xerneas", "yveltal", "zacian_crowned_sword", "zamazenta_crowned_shield", "zekrom", "zygarde_complete"]
+                }
+            ]
+        },
+        {
             "name": "willpower",
             "title": "Willpower Cup",
             "include": [
@@ -740,28 +806,29 @@
             "rules": ["Pokemon must be at or below 1, 500 CP to enter.", "Only Electric-,  Rock-,  Poison-,  Ice-,  and Dark-type Pokémon are eligible.", "Grass-,  Ground-,  Fighting-,  Steel-,  and Fairy-type Pokémon are not eligible.", "The following Pokémon are not allowed: Nidorina,  Grimer,  Lanturn,  Magcargo,  Sableye,  Mega Sableye,  Pachirisu,  Drapion,  Crustle,  Pachirisu,  Malamar,  Mega Malamar,  Dragalge,  Charjabug,  Minior,  Carkol,  Coalossal"]
         },
         {
-            "title": "Battle Frontier (Spectral)",
-            "cup": "spectral",
+            "title": "Battle Frontier (Bushido)",
+            "cup": "bushido",
             "cp": 1500,
-            "meta": "spectral",
+            "meta": "bushido",
             "showCup": true,
             "showFormat": true,
             "showMeta": true
         },
         {
-            "title": "Battle Frontier (Cauldron)",
-            "cup": "cauldron",
+            "title": "Battle Frontier (Capped)",
+            "cup": "capped",
             "cp": 2500,
-            "meta": "cauldron",
+            "meta": "capped",
             "showCup": true,
             "showFormat": true,
-            "showMeta": true
+            "showMeta": true,
+            "hideRankings": true
         },
         {
-            "title": "Battle Frontier (Master)",
-            "cup": "battlefrontiermaster",
+            "title": "Battle Frontier (Untapped)",
+            "cup": "untapped",
             "cp": 10000,
-            "meta": "battlefrontiermaster",
+            "meta": "untapped",
             "showCup": true,
             "showFormat": true,
             "showMeta": true

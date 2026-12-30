@@ -78,28 +78,29 @@
 		]
 	},
 	{
-		"title": "Battle Frontier (Spectral)",
-		"cup": "spectral",
+		"title": "Battle Frontier (Bushido)",
+		"cup": "bushido",
 		"cp": 1500,
-		"meta": "spectral",
+		"meta": "bushido",
 		"showCup": true,
 		"showFormat": true,
 		"showMeta": true
 	},
 	{
-		"title": "Battle Frontier (Cauldron)",
-		"cup": "cauldron",
+		"title": "Battle Frontier (Capped)",
+		"cup": "capped",
 		"cp": 2500,
-		"meta": "cauldron",
+		"meta": "capped",
 		"showCup": true,
 		"showFormat": true,
-		"showMeta": true
+		"showMeta": true,
+		"hideRankings": true
 	},
 	{
-		"title": "Battle Frontier (Master)",
-		"cup": "battlefrontiermaster",
+		"title": "Battle Frontier (Untapped)",
+		"cup": "untapped",
 		"cp": 10000,
-		"meta": "battlefrontiermaster",
+		"meta": "untapped",
 		"showCup": true,
 		"showFormat": true,
 		"showMeta": true

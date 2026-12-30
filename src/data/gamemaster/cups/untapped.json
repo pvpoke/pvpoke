@@ -1,0 +1,9 @@
+{
+    "name": "untapped",
+    "title": "Battle Frontier (Untapped)",
+    "include": [],
+    "exclude": [{
+        "filterType": "id",
+        "values": ["aerodactyl_mega","aggron_mega","ampharos_mega","blastoise_mega","blaziken_mega","chandelure_mega","charizard_mega_y","chesnaught_mega","clefable_mega","delphox_mega","dialga","dialga_origin","dragonite","dragonite_mega","eternatus","florges","gallade_mega","garchomp","garchomp_mega","gardevoir_mega","gengar_mega","goodra_hisuian","greninja_mega","groudon","groudon_primal","gyarados","gyarados_mega","heracross_mega","ho_oh","keldeo_ordinary","keldeo_resolute","kyogre","kyogre_primal","kyurem_black","kyurem_white","landorus_therian","latias_mega","latios_mega","lucario_mega","lugia","lunala","marshadow","melmetal","meloetta_aria","metagross","metagross_mega","mewtwo_mega_x","mewtwo_mega_y","necrozma_dawn_wings","necrozma_dusk_mane","nihilego","palkia","palkia_origin","rayquaza_mega","reshiram","rhyperior","salamence_mega","scizor_mega","solgaleo","steelix_mega","swampert_mega","tyranitar_mega","ursaluna","xerneas","yveltal","zacian_crowned_sword","zamazenta_crowned_shield","zekrom","zygarde_complete"]
+    }]
+}
