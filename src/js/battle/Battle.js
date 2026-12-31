@@ -1265,9 +1265,10 @@ function Battle(){
 
 				if(mode == "emulate"){
 					var effectiveness = defender.typeEffectiveness[move.type];
-					if(effectiveness > 1){
+					// Allow for float error, e.g. 1.6 * .625 for neutral hits on dual types
+					if(effectiveness > 1.001){
 						turnMessages.push({ index: defender.index, str: "Super effective!"});
-					} else if(effectiveness < 1){
+					} else if(effectiveness < .999){
 						turnMessages.push({ index: defender.index, str: "Not very effective..."});
 					}
 
